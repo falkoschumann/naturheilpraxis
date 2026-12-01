@@ -38,7 +38,7 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "bootstrap": "5.3.9",
-    "electron": "44.9.0",
+    "electron": "45.5.0",
     "electron-builder": "26.18.0",
     "monocart-coverage-reports": "2.13.2",
     "mustache": "4.2.0",
