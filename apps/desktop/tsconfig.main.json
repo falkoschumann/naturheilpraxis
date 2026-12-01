@@ -1,5 +1,5 @@
 {
-  "extends": "@muspellheim/typescript-config/tsconfig.node.json",
+  "extends": "@muspellheim/scripts/tsconfig/node.json",
   "compilerOptions": {
     "composite": true,
     "tsBuildInfoFile": "./node_modules/.cache/tsconfig.main.tsbuildinfo"

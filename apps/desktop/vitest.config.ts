@@ -1,7 +1,6 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
-import { base } from "@muspellheim/vitest-config";
-import { defineConfig, mergeConfig } from "vitest/config";
+import { base, defineConfig, mergeConfig } from "@muspellheim/scripts/vitest";
 
 // The processes of the app run in different environments, so each one is its
 // own project. Preload is tested in Node like the main process; its browser

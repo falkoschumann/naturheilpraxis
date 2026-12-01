@@ -12,10 +12,10 @@
     "node": ">=24"
   },
   "scripts": {
-    "format": "prettier --check .",
-    "format:fix": "prettier --write ."
+    "format": "muspellheim format",
+    "format:fix": "muspellheim format --fix"
   },
   "devDependencies": {
-    "prettier": "3.10.1"
+    "@muspellheim/scripts": "0.5.1"
   }
 }

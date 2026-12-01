@@ -1,9 +1,13 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
-import { defineConfig } from "eslint/config";
+import {
+  base,
+  react,
+  sheriff,
+  defineConfig,
+} from "@muspellheim/scripts/eslint";
 
-import { base, react, sheriff } from "@muspellheim/eslint-config";
-
+/** @type {ReturnType<typeof defineConfig>} */
 const config = defineConfig([base(), react, sheriff]);
 
 export default config;
