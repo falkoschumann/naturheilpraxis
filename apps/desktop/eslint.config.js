@@ -7,7 +7,6 @@ import {
   defineConfig,
 } from "@muspellheim/scripts/eslint";
 
-/** @type {ReturnType<typeof defineConfig>} */
 const config = defineConfig([base(), react, sheriff]);
 
 export default config;

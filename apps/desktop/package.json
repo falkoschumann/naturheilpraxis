@@ -23,9 +23,9 @@
   },
   "devDependencies": {
     "@fortawesome/fontawesome-free": "7.3.1",
-    "@muspellheim/scripts": "0.5.1",
-    "@muspellheim/typescript-config": "0.5.1",
-    "@muspellheim/sheriff-config": "0.5.1",
+    "@muspellheim/scripts": "0.5.2",
+    "@muspellheim/typescript-config": "0.5.2",
+    "@muspellheim/sheriff-config": "0.5.2",
     "@playwright/test": "1.65.1",
     "@popperjs/core": "2.11.8",
     "@tanstack/react-table": "9.3.1",
