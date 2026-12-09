@@ -1,7 +1,6 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
 import { fireEvent, render, screen } from "@testing-library/react";
-import { beforeEach, describe, expect, it } from "vitest";
 
 import type { DomainEvent } from "../../shared/domain/events.ts";
 import { App } from "./app.tsx";

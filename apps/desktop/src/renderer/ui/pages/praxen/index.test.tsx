@@ -1,7 +1,6 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
 import { fireEvent, render, screen, within } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
 
 import type { Praxis } from "../../../../shared/domain/entities.ts";
 import { FakeNaturheilpraxisApi } from "../../components/fake-naturheilpraxis-api.ts";

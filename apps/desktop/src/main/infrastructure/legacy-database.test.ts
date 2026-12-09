@@ -2,8 +2,6 @@
 
 import { DatabaseSync } from "node:sqlite";
 
-import { describe, expect, it } from "vitest";
-
 import { LegacyDatabase } from "./legacy-database.ts";
 
 describe("Legacy Database", () => {

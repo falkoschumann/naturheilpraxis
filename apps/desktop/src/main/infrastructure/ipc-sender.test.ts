@@ -1,7 +1,5 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
-import { describe, expect, it } from "vitest";
-
 import { isTrustedSender } from "./ipc-sender.ts";
 
 const rendererUrl =

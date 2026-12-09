@@ -2,7 +2,6 @@
 
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
-import { describe, expect, it } from "vitest";
 
 import type { NaturheilpraxisApi } from "../../../../shared/application/naturheilpraxis-api.ts";
 import type { PrintApi } from "../../../../shared/application/print-api.ts";

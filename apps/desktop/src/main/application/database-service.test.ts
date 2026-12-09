@@ -4,8 +4,6 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
-
 import { SqliteEventStore } from "../infrastructure/event-store.ts";
 import type {
   FileDialog,

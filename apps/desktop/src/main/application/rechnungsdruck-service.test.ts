@@ -1,7 +1,5 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
-import { describe, expect, it } from "vitest";
-
 import type { DomainEvent } from "../../shared/domain/events.ts";
 import { resolveRechnungId } from "../infrastructure/app-protocol.ts";
 import { SqliteEventStore } from "../infrastructure/event-store.ts";

@@ -1,7 +1,6 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
 import { fireEvent, render, screen } from "@testing-library/react";
-import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { FakeDatabaseApi } from "../../components/fake-database-api.ts";
 import { StartPage } from "./index.tsx";

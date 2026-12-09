@@ -16,6 +16,6 @@
     "format:fix": "muspellheim format --fix"
   },
   "devDependencies": {
-    "@muspellheim/scripts": "0.5.2"
+    "@muspellheim/scripts": "0.6.0"
   }
 }

@@ -5,8 +5,9 @@ import {
   react,
   sheriff,
   defineConfig,
+  web,
 } from "@muspellheim/scripts/eslint";
 
-const config = defineConfig([base(), react, sheriff]);
+const config = defineConfig([base(), react, sheriff, web]);
 
 export default config;

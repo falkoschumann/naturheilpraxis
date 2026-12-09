@@ -1,7 +1,5 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
-import { describe, expect, it } from "vitest";
-
 import type { DomainEvent } from "./events.ts";
 import {
   initialReadModel,

@@ -23,16 +23,13 @@
   },
   "devDependencies": {
     "@fortawesome/fontawesome-free": "7.3.1",
-    "@muspellheim/scripts": "0.5.2",
-    "@muspellheim/typescript-config": "0.5.2",
-    "@muspellheim/sheriff-config": "0.5.2",
+    "@muspellheim/scripts": "0.6.0",
     "@playwright/test": "1.65.2",
     "@popperjs/core": "2.11.8",
     "@tanstack/react-table": "9.3.1",
     "@tanstack/react-virtual": "3.14.32",
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
-    "@softarc/sheriff-core": "0.20.1",
     "@types/bootstrap": "5.2.11",
     "@types/mustache": "4.2.6",
     "@types/react": "19.3.3",
@@ -47,7 +44,6 @@
     "react-router": "8.5.3",
     "sass": "1.108.2",
     "vite": "8.4.1",
-    "vitest": "5.1.2",
     "yaml": "2.9.1"
   }
 }

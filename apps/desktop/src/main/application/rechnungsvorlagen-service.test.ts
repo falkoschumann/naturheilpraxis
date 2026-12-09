@@ -4,8 +4,6 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
-
 import { rechnungsvorlageUrl } from "../../shared/application/rechnungsvorlagen-api.ts";
 import type { DomainEvent } from "../../shared/domain/events.ts";
 import { resolveVorlagengeltung } from "../infrastructure/app-protocol.ts";

@@ -1,8 +1,6 @@
 // Copyright (c) 2026 Falko Schumann. MIT license.
 
-import { type SheriffConfig } from "@softarc/sheriff-core";
-
-import { components } from "@muspellheim/sheriff-config";
+import { components, type SheriffConfig } from "@muspellheim/scripts/sheriff";
 
 export const config: SheriffConfig = {
   ...components,
